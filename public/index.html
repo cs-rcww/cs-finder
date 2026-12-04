@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ค้นหาห้องเรียน &amp; ห้องพักอาจารย์ - CS Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="app-header">
+        <div class="header-top">
+            <div>
+                <h1>ค้นหาห้องเรียน &amp; ห้องพักอาจารย์</h1>
+                <p class="subtitle">หมวดสาขาวิชาวิทยาการคอมพิวเตอร์</p>
+            </div>
+            <a href="admin-login.html" class="admin-link">Admin</a>
+        </div>
+        <input type="text" id="searchInput" placeholder="พิมพ์หมายเลขห้อง, ชื่อห้อง, ชื่อตึก หรือชื่ออาจารย์...">
+    </header>
+
+    <main id="resultList" class="card-container"></main>
+
+    <div id="detailModal" class="modal hidden">
+        <div class="modal-content">
+            <button id="closeModal" class="close-btn" aria-label="ปิด">&times;</button>
+            <span id="modalBadge" class="badge"></span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalSubTitle" class="sub-text"></p>
+
+            <div class="info-box">
+                <div><strong>อาคาร:</strong> <span id="modalBuilding"></span></div>
+                <div><strong>หมายเลขห้อง:</strong> <span id="modalRoomCode"></span></div>
+                <div><strong>ชั้น:</strong> <span id="modalFloor"></span></div>
+                <div><strong>ประเภทห้อง:</strong> <span id="modalRoomType"></span></div>
+                <div><strong>ตำแหน่งห้อง:</strong> <span id="modalPosition"></span></div>
+                <div id="lecturerBox"><strong>อาจารย์ประจำห้อง:</strong> <span id="modalLecturer"></span></div>
+            </div>
+
+            <div class="direction-box">
+                <strong>คำอธิบายเส้นทางเดินภายในอาคาร:</strong>
+                <p id="modalDirection"></p>
+                <img id="modalFloorImg" src="" alt="แผนผังอาคาร">
+            </div>
+
+            <a id="navigateBtn" href="#" target="_blank" rel="noopener noreferrer" class="nav-btn">
+                เปิดดูตำแหน่งตึกบน Google Maps
+            </a>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
